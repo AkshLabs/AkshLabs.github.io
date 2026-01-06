@@ -1,0 +1,95 @@
+[00:00:02.623] Server  LOG     ✓ Ready in 2.4s
+[00:00:04.759] Server  ERROR   ⨯ ./src/app/layout.tsx:2:1
+Module not found: Can't resolve '@fontsource/inter/variable.css'
+  1 | import type { Metadata } from "next";
+> 2 | import "@fontsource/inter/variable.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import "@fontsource/space-grotesk/variable.css";
+  4 | import "./globals.css";
+  5 |
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+./src/app/layout.tsx:3:1
+Module not found: Can't resolve '@fontsource/space-grotesk/variable.css'
+  1 | import type { Metadata } from "next";
+  2 | import "@fontsource/inter/variable.css";
+> 3 | import "@fontsource/space-grotesk/variable.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import "./globals.css";
+  5 |
+  6 | export const metadata: Metadata = {
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:05.400] Browser ERROR   uncaughtError: Error: ./src/app/layout.tsx:2:1
+Module not found: Can't resolve '@fontsource/inter/variable.css'
+  1 | import type { Metadata } from "next";
+> 2 | import "@fontsource/inter/variable.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import "@fontsource/space-grotesk/variable.css";
+  4 | import "./globals.css";
+  5 |
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:00:05.559] Browser ERROR   ./src/app/layout.tsx:2:1
+Module not found: Can't resolve '@fontsource/inter/variable.css'
+  1 | import type { Metadata } from "next";
+> 2 | import "@fontsource/inter/variable.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import "@fontsource/space-grotesk/variable.css";
+  4 | import "./globals.css";
+  5 |
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:05.559] Browser ERROR   ./src/app/layout.tsx:3:1
+Module not found: Can't resolve '@fontsource/space-grotesk/variable.css'
+  1 | import type { Metadata } from "next";
+  2 | import "@fontsource/inter/variable.css";
+> 3 | import "@fontsource/space-grotesk/variable.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import "./globals.css";
+  5 |
+  6 | export const metadata: Metadata = {
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:05.966] Browser ERROR   ./src/app/layout.tsx:2:1
+Module not found: Can't resolve '@fontsource/inter/variable.css'
+  1 | import type { Metadata } from "next";
+> 2 | import "@fontsource/inter/variable.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  3 | import "@fontsource/space-grotesk/variable.css";
+  4 | import "./globals.css";
+  5 |
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:05.966] Browser ERROR   ./src/app/layout.tsx:3:1
+Module not found: Can't resolve '@fontsource/space-grotesk/variable.css'
+  1 | import type { Metadata } from "next";
+  2 | import "@fontsource/inter/variable.css";
+> 3 | import "@fontsource/space-grotesk/variable.css";
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 | import "./globals.css";
+  5 |
+  6 | export const metadata: Metadata = {
+
+https://nextjs.org/docs/messages/module-not-found
+[00:00:16.531] Server  LOG     ✓ Compiled in 116ms
+[00:00:16.735] Server  ERROR   ⨯ Error: Attempted to call createMotionComponent() from the server but createMotionComponent is on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.
+[00:00:16.926] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:16.926] Browser ERROR   uncaughtError: Error: Attempted to call createMotionComponent() from the server but createMotionComponent is on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.
+[00:00:19.991] Server  ERROR   ⨯ Error: Attempted to call createMotionComponent() from the server but createMotionComponent is on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.
+[00:00:20.149] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:20.149] Browser ERROR   uncaughtError: Error: Attempted to call createMotionComponent() from the server but createMotionComponent is on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.
+[00:00:41.659] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
